@@ -4,12 +4,14 @@ Software:
 - [Atom](https://atom.io/) (editor)
 
 Atom plugins:
-- Parinfer (infers lisp's brackets)
-- editorconfig (consistent cross editor configuration see .editorconfig file)
-- proto-repl (clojure REPL & integrated environment)
-- ink (used by proto-repl for richer UIs)
-- (optional) proto-repl-charts (generate charts from clojure data into Atom)
+- [Parinfer](https://shaunlebron.github.io/parinfer/) (infers lisp's brackets)
+- [editorconfig](http://editorconfig.org/) (consistent cross editor configuration see .editorconfig file)
+- [proto-repl](https://atom.io/packages/proto-repl) (clojure REPL & integrated environment)
+- [ink](https://atom.io/packages/ink) (used by proto-repl for richer UIs)
+- (optional) [proto-repl-charts](https://atom.io/packages/proto-repl-charts) (generate charts from clojure data into Atom)
 
 ```sh
 apm install Parinfer editorconfig proto-repl ink proto-repl-charts
 ```
+
+More advance Atom settings: https://git.io/atom_clojure_setup
