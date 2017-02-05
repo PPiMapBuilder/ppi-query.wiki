@@ -1,5 +1,8 @@
 ```bash
+sudo add-apt-repository -y ppa:webupd8team/atom # Atom
+sudo apt-get -y update
 sudo apt-get -y --force-yes install git openjdk-8-jre atom
+
 wget https://raw.githubusercontent.com/technomancy/leiningen/stable/bin/lein -P ~/bin
 apm install Parinfer editorconfig proto-repl ink proto-repl-charts
 ```
