@@ -1,3 +1,9 @@
+```bash
+sudo apt-get -y --force-yes install git openjdk-8-jre atom
+wget https://raw.githubusercontent.com/technomancy/leiningen/stable/bin/lein -P ~/bin
+apm install Parinfer editorconfig proto-repl ink proto-repl-charts
+```
+
 Software:
 - git (duh!)
 - [Leiningen](https://leiningen.org/) (project & build management)
