@@ -7,6 +7,7 @@ sudo apt-get -y update
 sudo apt-get -y --force-yes install git openjdk-8-jre atom
 
 wget https://raw.githubusercontent.com/technomancy/leiningen/stable/bin/lein -P ~/bin
+chmod a+x ~/bin/lein
 apm install Parinfer editorconfig proto-repl ink proto-repl-charts
 ```
 ______
